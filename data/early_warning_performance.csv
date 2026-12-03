@@ -1,0 +1,2 @@
+degradation_start,fault_start,first_critical_warning,lead_time_readings,early_warning_detected,healthy_readings,false_alerts,false_critical_alerts,false_alert_rate_percent
+2200,2700,2289,411,True,2200,112,0,5.090909090909091
