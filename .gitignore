@@ -22,3 +22,5 @@ data/real_world/*.txt
 *.log
 Thumbs.db
 .DS_Store
+*.bak
+requirements-local.txt

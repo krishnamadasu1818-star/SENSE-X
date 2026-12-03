@@ -140,7 +140,7 @@ st.sidebar.divider()
 st.sidebar.success("Dashboard Online")
 
 st.sidebar.caption(
-    "SENSE-X | Version 2.0"
+    "SENSE-X | Version 3.0"
 )
 
 # --------------------------------------------------
@@ -365,40 +365,9 @@ elif page == "Sensor Analytics":
 
 elif page == "Live Monitoring":
 
-    st.header("Real-Time Machine Monitoring")
+    from live_monitor import render_live_monitor
 
-    st.info(
-        "The live monitoring engine runs as a "
-        "separate Streamlit application."
-    )
-
-    st.write(
-        "Open a second VS Code terminal and "
-        "execute the following command:"
-    )
-
-    st.code(
-        r".\venv\Scripts\python.exe -m streamlit "
-        r"run live_monitor.py --server.port 8502",
-        language="powershell"
-    )
-
-    st.link_button(
-        "Open Live AI Monitor",
-        "http://localhost:8502"
-    )
-
-    st.subheader("Live Monitoring Features")
-
-    st.write("• Real-time sensor simulation")
-
-    st.write("• Isolation Forest predictions")
-
-    st.write("• Autoencoder predictions")
-
-    st.write("• Sensor-level Explainable AI")
-
-    st.write("• Interactive fault simulation")
+    render_live_monitor()
 
 # --------------------------------------------------
 # 9. EXPLAINABLE AI PAGE
@@ -464,7 +433,7 @@ elif page == "Explainable AI":
 
     st.write(
         "Individual Autoencoder explanations "
-        "are available in the Live Monitoring app."
+        "are available on the Live Monitoring page."
     )
 
 # --------------------------------------------------
@@ -758,6 +727,6 @@ elif page == "About Project":
 st.divider()
 
 st.caption(
-    "SENSE-X v2.0 | Intelligent Machine Monitoring "
+    "SENSE-X v3.0 | Intelligent Machine Monitoring "
     "| Machine Learning & Deep Learning"
 )
