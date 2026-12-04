@@ -1,138 +1,116 @@
 
 # ⚙️ SENSE-X
+
 ### An AI That Learns When Something Is About to Go Wrong
 
-An intelligent industrial machine monitoring system
-combining Machine Learning, Deep Learning, Explainable AI,
-and real-time anomaly detection.
+![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Machine Learning](https://img.shields.io/badge/Machine-Learning-orange)
+![PyTorch](https://img.shields.io/badge/PyTorch-DeepLearning-red)
+![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-green)
+![Version](https://img.shields.io/badge/Version-3.0-purple)
 
-## 🎯 Project Motivation
+## 🚀 Live Application
 
-Traditional machine monitoring systems often identify
-problems after abnormal conditions occur.
+[Launch SENSE-X AI Dashboard](https://sense-xgit-l2sgaxexdek4y7waqnhz9y.streamlit.app/)
 
-SENSE-X explores how artificial intelligence can identify
-developing machine abnormalities, generate early warnings,
-and explain the sensor patterns behind its predictions.
+## 📌 Project Overview
 
-## 🚀 Key Features
+SENSE-X is a hybrid artificial intelligence research
+prototype designed to detect abnormal industrial machine
+behaviour and generate early warnings.
+
+It combines machine learning, deep learning, explainable
+AI and interactive sensor simulation within a unified
+cloud-deployed application.
+
+## 🎯 Problem Statement
+
+Unexpected machine failures can cause production
+downtime, financial losses and maintenance challenges.
+
+SENSE-X explores how AI-based anomaly detection can
+support proactive machine monitoring and maintenance.
+
+## ✨ Key Features
 
 - Hybrid AI anomaly detection
-- Real-time machine sensor simulation
+- Isolation Forest
 - Deep Learning Autoencoder
-- Explainable AI with sensor-level attribution
-- Industrial fault classification
-- Early-warning lead-time analysis
+- Random Forest classification
+- Real-time simulated sensor monitoring
+- Persistent early-warning mechanism
+- Explainable AI
+- Interactive fault simulation
 - Machine health index
-- Interactive industrial dashboard
 - Downloadable alert reports
-- Real-world industrial dataset evaluation
+- Cloud-deployed dashboard
 
-## 🧠 AI Models
-
-| Model | Purpose |
-|---|---|
-| Isolation Forest | Unsupervised anomaly detection |
-| Autoencoder | Deep learning anomaly detection |
-| Random Forest | Supervised industrial fault classification |
-
-## 🏗️ System Architecture
+## 🧠 System Architecture
 
 ```mermaid
 flowchart TD
-    A[Simulated Machine Sensors] --> B[Data Preprocessing]
+    A[Sensor Data] --> B[Data Preprocessing]
     B --> C[Isolation Forest]
     B --> D[Autoencoder]
     C --> E[Hybrid AI Engine]
     D --> E
     D --> F[Explainable AI]
-    E --> G[Early Warning Analysis]
-    H[Industrial Dataset] --> I[Feature Engineering]
-    I --> J[Random Forest]
-    J --> K[Model Evaluation]
-    F --> L[SENSE-X Dashboard]
-    G --> L
-    K --> L
+    E --> G[Persistent Early Warning]
+    G --> H[Streamlit Dashboard]
+    F --> H
+    I[UCI Hydraulic Dataset] --> J[Random Forest]
+    J --> H
 ```
 
-## 📡 Simulated Sensor Parameters
+## 📊 Project Highlights
+
+| Parameter | Value |
+|---|---|
+| Synthetic sensor readings | 3,000 |
+| Real-world operating cycles | 2,205 |
+| AI algorithms | 3 |
+| Simulated sensor parameters | 5 |
+| Dashboard pages | 8 |
+| Simulation modes | 4 |
+| Application version | 3.0 |
+
+## ⚙️ Monitored Sensors
 
 - Temperature
 - Vibration
-- Motor speed
+- Motor Speed (RPM)
 - Sound
-- Power consumption
+- Power Consumption
 
-## 🖥️ Dashboard Features
+## 🚨 Machine Alert Levels
 
-1. AI Command Center
+| Status | Description |
+|---|---|
+| NORMAL | Neither model detects an anomaly |
+| WATCH | One model detects an anomaly |
+| HIGH ALERT | Both models detect an anomaly |
+| CRITICAL WARNING | Persistent high alerts |
+
+## 🖥️ Dashboard Modules
+
+1. Overview
 2. Sensor Analytics
-3. Live Machine Monitoring
+3. Live Monitoring
 4. Explainable AI
-5. Early Warning Intelligence
+5. Early Warning
 6. Model Performance
 7. Alert Center
-8. Project Overview
+8. About Project
 
-## 🛠️ Technology Stack
-
-- Python
-- NumPy
-- Pandas
-- Scikit-learn
-- PyTorch
-- Streamlit
-- Plotly
-- Matplotlib
-- Git and GitHub
-
-## 📊 Real-World Dataset
-
-Condition Monitoring of Hydraulic Systems
-
-Source: UCI Machine Learning Repository
-
-- 2,205 operating cycles
-- Five selected sensor channels
-- Ten engineered statistical features
-- Real experimental machine condition labels
-
-Dataset creators:
-Helwig, Pignanelli and Schütze.
-
-License: CC BY 4.0
-
-Dataset:
-https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems
-
-## 📈 Model Evaluation
-
-The real-world classification experiment evaluates:
-
-- Accuracy
-- Balanced Accuracy
-- Precision
-- Recall
-- F1 Score
-- Macro F1 Score
-- Confusion Matrix
-- Feature Importance
-
-Early-warning experiments evaluate:
-
-- Warning lead time
-- False alert rate
-- Critical alert readings
-
-## 📸 Dashboard Screenshots
+## 📸 Application Screenshots
 
 ### AI Command Center
 
-![Command Center](screenshots/overview.png)
+![Overview](screenshots/overview.png)
 
-### Live Machine Monitoring
+### Live Monitoring
 
-![Live Monitor](screenshots/live_monitor.png)
+![Live Monitoring](screenshots/live_monitor.png)
 
 ### Explainable AI
 
@@ -142,9 +120,26 @@ Early-warning experiments evaluate:
 
 ![Model Performance](screenshots/model_performance.png)
 
-## ⚙️ Installation
+## 🛠️ Technology Stack
 
-Clone this repository and open the project folder.
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- PyTorch
+- Plotly
+- Matplotlib
+- Streamlit
+- Git and GitHub
+
+## 💻 Local Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/krishnamadasu1818-star/praneeth-krishna.git
+cd praneeth-krishna
+```
 
 Create a virtual environment:
 
@@ -152,50 +147,56 @@ Create a virtual environment:
 python -m venv venv
 ```
 
-Install dependencies:
+Install dependencies on Windows:
 
 ```powershell
 .\venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-Launch the Command Center:
+Launch the application:
 
 ```powershell
-.\venv\Scripts\python.exe -m streamlit run sensex_app.py --server.port 8501
+.\venv\Scripts\python.exe -m streamlit run sensex_app.py
 ```
 
-Launch the Live Monitor in another terminal:
+## 📚 Real-World Dataset
 
-```powershell
-.\venv\Scripts\python.exe -m streamlit run live_monitor.py --server.port 8503
-```
+UCI Condition Monitoring of Hydraulic Systems.
 
-## 🔬 Limitations
+Dataset creators: Helwig, Pignanelli and Schutze.
 
-- Live machine monitoring uses simulated sensor readings.
-- Early-warning analysis uses simulated degradation events.
-- The industrial dataset is highly imbalanced.
-- Random cycle splitting may inflate evaluation performance.
-- Sensor attribution does not establish physical root causes.
-- The health index is a heuristic, not a failure probability.
-- Independent real-world failure forecasting is not established.
+License: CC BY 4.0.
+
+[Original Dataset](https://archive.ics.uci.edu/dataset/447/condition+monitoring+of+hydraulic+systems)
+
+## ⚠️ Research Limitations
+
+- Live monitoring uses simulated sensor readings.
+- The machine health index is heuristic.
+- The real-world dataset is highly imbalanced.
+- Random cycle splitting may overestimate model
+  generalization.
+- Independent real-world failure forecasting has
+  not yet been established.
+- Explainable AI contributions do not establish
+  physical root causes.
 
 ## 🔮 Future Enhancements
 
 - Physical IoT sensor integration
-- Remaining useful life prediction
-- Multivariate time-series forecasting
-- Automated model retraining
-- Multi-machine monitoring
-- Cloud-based deployment
-- Industrial digital twin integration
+- MQTT-based data streaming
+- Remaining Useful Life estimation
+- Independent machine validation
+- Time-series forecasting
+- Automated maintenance notifications
+- Industrial edge deployment
 
-## 👨‍💻 Author
+## 🌐 Deployment
 
-Developed by Praneeth krishna
+Deployed using Streamlit Community Cloud.
 
-Machine Learning | Deep Learning | Artificial Intelligence
+[Try SENSE-X Live](https://sense-xgit-l2sgaxexdek4y7waqnhz9y.streamlit.app/)
 
 ---
 
-SENSE-X — Detect. Explain. Warn.
+SENSE-X | Hybrid AI for Intelligent Machine Monitoring
